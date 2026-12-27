@@ -1,0 +1,1625 @@
+{
+  "minecraft:badlands": [
+    {
+      "src": "./screens/minecraft/badlands.webp",
+      "url": "https://minecraft.wiki/w/File:Badlands.png",
+      "image": "https://minecraft.wiki/images/Badlands.png?8ac69",
+      "credit": "Uploaded by Skullfury on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:bamboo_jungle": [
+    {
+      "src": "./screens/minecraft/bamboo_jungle.webp",
+      "url": "https://minecraft.wiki/w/File:Bamboo_Jungle.png",
+      "image": "https://minecraft.wiki/images/Bamboo_Jungle.png?f0875",
+      "credit": "Uploaded by MinecraftBedrockPlayer7 on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:beach": [
+    {
+      "src": "./screens/minecraft/beach.webp",
+      "url": "https://minecraft.wiki/w/File:Beach.png",
+      "image": "https://minecraft.wiki/images/Beach.png?c198b",
+      "credit": "Uploaded by User-12316399 on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:birch_forest": [
+    {
+      "src": "./screens/minecraft/birch_forest.webp",
+      "url": "https://minecraft.wiki/w/File:Birch_Forest.png",
+      "image": "https://minecraft.wiki/images/Birch_Forest.png?4872e",
+      "credit": "Uploaded by Harri on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:cherry_grove": [
+    {
+      "src": "./screens/minecraft/cherry_grove.webp",
+      "url": "https://minecraft.wiki/w/File:Cherry_Grove.png",
+      "image": "https://minecraft.wiki/images/Cherry_Grove.png?72fbb",
+      "credit": "Uploaded by MinecraftBedrockPlayer7 on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:cold_ocean": [
+    {
+      "src": "./screens/minecraft/cold_ocean.webp",
+      "url": "https://minecraft.wiki/w/File:Cold_Ocean.png",
+      "image": "https://minecraft.wiki/images/Cold_Ocean.png?f033c",
+      "credit": "Uploaded by MinecraftBedrockPlayer7 on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:dappled_forest": [
+    {
+      "src": "./screens/minecraft/dappled_forest.webp",
+      "url": "https://minecraft.wiki/w/File:Dappled_Forest.png",
+      "image": "https://minecraft.wiki/images/Dappled_Forest.png?3ce96",
+      "credit": "Uploaded by MinecraftBedrockPlayer7 on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:dark_forest": [
+    {
+      "src": "./screens/minecraft/dark_forest.webp",
+      "url": "https://minecraft.wiki/w/File:Dark_Forest.png",
+      "image": "https://minecraft.wiki/images/Dark_Forest.png?6058b",
+      "credit": "Uploaded by Pluey on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:deep_cold_ocean": [
+    {
+      "src": "./screens/minecraft/deep_cold_ocean.webp",
+      "url": "https://minecraft.wiki/w/File:Deep_Cold_Ocean.png",
+      "image": "https://minecraft.wiki/images/Deep_Cold_Ocean.png?9c745",
+      "credit": "Uploaded by MinecraftBedrockPlayer7 on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:deep_dark": [
+    {
+      "src": "./screens/minecraft/deep_dark.webp",
+      "url": "https://minecraft.wiki/w/File:Deep_Dark_Light.png",
+      "image": "https://minecraft.wiki/images/Deep_Dark_Light.png?12f2a",
+      "credit": "Uploaded by JoshIzBored on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:deep_frozen_ocean": [
+    {
+      "src": "./screens/minecraft/deep_frozen_ocean.webp",
+      "url": "https://minecraft.wiki/w/File:Deep_Frozen_Ocean.png",
+      "image": "https://minecraft.wiki/images/Deep_Frozen_Ocean.png?e31cc",
+      "credit": "Uploaded by MinecraftBedrockPlayer7 on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:deep_lukewarm_ocean": [
+    {
+      "src": "./screens/minecraft/deep_lukewarm_ocean.webp",
+      "url": "https://minecraft.wiki/w/File:Deep_Lukewarm_Ocean.png",
+      "image": "https://minecraft.wiki/images/Deep_Lukewarm_Ocean.png?a2b75",
+      "credit": "Uploaded by MinecraftBedrockPlayer7 on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:deep_ocean": [
+    {
+      "src": "./screens/minecraft/deep_ocean.webp",
+      "url": "https://minecraft.wiki/w/File:Deep_Ocean.png",
+      "image": "https://minecraft.wiki/images/Deep_Ocean.png?26ef7",
+      "credit": "Uploaded by MinecraftBedrockPlayer7 on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:desert": [
+    {
+      "src": "./screens/minecraft/desert.webp",
+      "url": "https://minecraft.wiki/w/File:Desert.png",
+      "image": "https://minecraft.wiki/images/Desert.png?c3501",
+      "credit": "Uploaded by MinecraftBedrockPlayer7 on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:dripstone_caves": [
+    {
+      "src": "./screens/minecraft/dripstone_caves.webp",
+      "url": "https://minecraft.wiki/w/File:Dripstone_Caves_Light.png",
+      "image": "https://minecraft.wiki/images/Dripstone_Caves_Light.png?af3f8",
+      "credit": "Uploaded by Harri on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:eroded_badlands": [
+    {
+      "src": "./screens/minecraft/eroded_badlands.webp",
+      "url": "https://minecraft.wiki/w/File:Eroded_Badlands.png",
+      "image": "https://minecraft.wiki/images/Eroded_Badlands.png?9b06a",
+      "credit": "Uploaded by MinecraftBedrockPlayer7 on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:flower_forest": [
+    {
+      "src": "./screens/minecraft/flower_forest.webp",
+      "url": "https://minecraft.wiki/w/File:Flower_Forest.png",
+      "image": "https://minecraft.wiki/images/Flower_Forest.png?d85ec",
+      "credit": "Uploaded by Mariberry-hearn on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:forest": [
+    {
+      "src": "./screens/minecraft/forest.webp",
+      "url": "https://minecraft.wiki/w/File:Forest.png",
+      "image": "https://minecraft.wiki/images/Forest.png?536a7",
+      "credit": "Uploaded by Brandcraft on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:frozen_ocean": [
+    {
+      "src": "./screens/minecraft/frozen_ocean.webp",
+      "url": "https://minecraft.wiki/w/File:Frozen_Ocean.png",
+      "image": "https://minecraft.wiki/images/Frozen_Ocean.png?f8ec5",
+      "credit": "Uploaded by MinecraftBedrockPlayer7 on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:frozen_peaks": [
+    {
+      "src": "./screens/minecraft/frozen_peaks.webp",
+      "url": "https://minecraft.wiki/w/File:Frozen_Peaks.png",
+      "image": "https://minecraft.wiki/images/Frozen_Peaks.png?579d0",
+      "credit": "Uploaded by Harri on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:frozen_river": [
+    {
+      "src": "./screens/minecraft/frozen_river.webp",
+      "url": "https://minecraft.wiki/w/File:Frozen_River.png",
+      "image": "https://minecraft.wiki/images/Frozen_River.png?7a808",
+      "credit": "Uploaded by MinecraftBedrockPlayer7 on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:grove": [
+    {
+      "src": "./screens/minecraft/grove.webp",
+      "url": "https://minecraft.wiki/w/File:Grove.png",
+      "image": "https://minecraft.wiki/images/Grove.png?41d49",
+      "credit": "Uploaded by Harri on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:ice_caves": [
+    {
+      "src": "./screens/minecraft/ice_caves.webp",
+      "url": "https://minecraft.wiki/w/File:Ice_Caves_Light.png",
+      "image": "https://minecraft.wiki/images/Ice_Caves_Light.png?848c7",
+      "credit": "Uploaded by LavaBucket on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:ice_spikes": [
+    {
+      "src": "./screens/minecraft/ice_spikes.webp",
+      "url": "https://minecraft.wiki/w/File:Ice_Spikes.png",
+      "image": "https://minecraft.wiki/images/Ice_Spikes.png?0c78c",
+      "credit": "Uploaded by MinecraftBedrockPlayer7 on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:jagged_peaks": [
+    {
+      "src": "./screens/minecraft/jagged_peaks.webp",
+      "url": "https://minecraft.wiki/w/File:Jagged_Peaks.png",
+      "image": "https://minecraft.wiki/images/Jagged_Peaks.png?4f356",
+      "credit": "Uploaded by Harri on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:jungle": [
+    {
+      "src": "./screens/minecraft/jungle.webp",
+      "url": "https://minecraft.wiki/w/File:Jungle.png",
+      "image": "https://minecraft.wiki/images/Jungle.png?0e116",
+      "credit": "Uploaded by MinecraftBedrockPlayer7 on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:lukewarm_ocean": [
+    {
+      "src": "./screens/minecraft/lukewarm_ocean.webp",
+      "url": "https://minecraft.wiki/w/File:Lukewarm_Ocean.png",
+      "image": "https://minecraft.wiki/images/Lukewarm_Ocean.png?b4988",
+      "credit": "Uploaded by MinecraftBedrockPlayer7 on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:lush_caves": [
+    {
+      "src": "./screens/minecraft/lush_caves.webp",
+      "url": "https://minecraft.wiki/w/File:Lush_Caves.png",
+      "image": "https://minecraft.wiki/images/Lush_Caves.png?5eb3e",
+      "credit": "Uploaded by Harri on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:mangrove_swamp": [
+    {
+      "src": "./screens/minecraft/mangrove_swamp.webp",
+      "url": "https://minecraft.wiki/w/File:Mangrove_Swamp.png",
+      "image": "https://minecraft.wiki/images/Mangrove_Swamp.png?49200",
+      "credit": "Uploaded by Lumincand on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:meadow": [
+    {
+      "src": "./screens/minecraft/meadow.webp",
+      "url": "https://minecraft.wiki/w/File:Meadow.png",
+      "image": "https://minecraft.wiki/images/Meadow.png?ca259",
+      "credit": "Uploaded by MinecraftBedrockPlayer7 on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:mushroom_fields": [
+    {
+      "src": "./screens/minecraft/mushroom_fields.webp",
+      "url": "https://minecraft.wiki/w/File:Mushroom_Fields.png",
+      "image": "https://minecraft.wiki/images/Mushroom_Fields.png?98d46",
+      "credit": "Uploaded by MinecraftBedrockPlayer7 on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:ocean": [
+    {
+      "src": "./screens/minecraft/ocean.webp",
+      "url": "https://minecraft.wiki/w/File:Ocean.png",
+      "image": "https://minecraft.wiki/images/Ocean.png?5cb8c",
+      "credit": "Uploaded by MinecraftBedrockPlayer7 on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:old_growth_birch_forest": [
+    {
+      "src": "./screens/minecraft/old_growth_birch_forest.webp",
+      "url": "https://minecraft.wiki/w/File:Old_Growth_Birch_Forest.png",
+      "image": "https://minecraft.wiki/images/Old_Growth_Birch_Forest.png?f2c15",
+      "credit": "Uploaded by MinecraftBedrockPlayer7 on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:old_growth_pine_taiga": [
+    {
+      "src": "./screens/minecraft/old_growth_pine_taiga.webp",
+      "url": "https://minecraft.wiki/w/File:Old_Growth_Pine_Taiga.png",
+      "image": "https://minecraft.wiki/images/Old_Growth_Pine_Taiga.png?adba8",
+      "credit": "Uploaded by Brandcraft on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:old_growth_spruce_taiga": [
+    {
+      "src": "./screens/minecraft/old_growth_spruce_taiga.webp",
+      "url": "https://minecraft.wiki/w/File:Old_Growth_Spruce_Taiga.png",
+      "image": "https://minecraft.wiki/images/Old_Growth_Spruce_Taiga.png?d5ff3",
+      "credit": "Uploaded by Mariberry-hearn on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:pale_garden": [
+    {
+      "src": "./screens/minecraft/pale_garden.webp",
+      "url": "https://minecraft.wiki/w/File:Pale_Garden.png",
+      "image": "https://minecraft.wiki/images/Pale_Garden.png?6ceae",
+      "credit": "Uploaded by Amirhosseinta on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:plains": [
+    {
+      "src": "./screens/minecraft/plains.webp",
+      "url": "https://minecraft.wiki/w/File:Plains.png",
+      "image": "https://minecraft.wiki/images/Plains.png",
+      "credit": "Uploaded by HurricaneBeryl on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:river": [
+    {
+      "src": "./screens/minecraft/river.webp",
+      "url": "https://minecraft.wiki/w/File:River.png",
+      "image": "https://minecraft.wiki/images/River.png?fec0b",
+      "credit": "Uploaded by LavaBucket on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:savanna": [
+    {
+      "src": "./screens/minecraft/savanna.webp",
+      "url": "https://minecraft.wiki/w/File:Savanna.png",
+      "image": "https://minecraft.wiki/images/Savanna.png?87338",
+      "credit": "Uploaded by User-12316399 on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:savanna_plateau": [
+    {
+      "src": "./screens/minecraft/savanna_plateau.webp",
+      "url": "https://minecraft.wiki/w/File:Savanna_Plateau.png",
+      "image": "https://minecraft.wiki/images/Savanna_Plateau.png?6db03",
+      "credit": "Uploaded by User-12316399 on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:snowy_beach": [
+    {
+      "src": "./screens/minecraft/snowy_beach.webp",
+      "url": "https://minecraft.wiki/w/File:Snowy_Beach.png",
+      "image": "https://minecraft.wiki/images/Snowy_Beach.png?612dd",
+      "credit": "Uploaded by MinecraftBedrockPlayer7 on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:snowy_plains": [
+    {
+      "src": "./screens/minecraft/snowy_plains.webp",
+      "url": "https://minecraft.wiki/w/File:Snowy_Plains.png",
+      "image": "https://minecraft.wiki/images/Snowy_Plains.png?7b6cd",
+      "credit": "Uploaded by Skullfury on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:snowy_slopes": [
+    {
+      "src": "./screens/minecraft/snowy_slopes.webp",
+      "url": "https://minecraft.wiki/w/File:Snowy_Slopes_1.18.png",
+      "image": "https://minecraft.wiki/images/Snowy_Slopes_1.18.png?a2ef0",
+      "credit": "Uploaded by Skullfury on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:snowy_taiga": [
+    {
+      "src": "./screens/minecraft/snowy_taiga.webp",
+      "url": "https://minecraft.wiki/w/File:Snowy_Taiga.png",
+      "image": "https://minecraft.wiki/images/Snowy_Taiga.png?515d6",
+      "credit": "Uploaded by Harri on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:sparse_jungle": [
+    {
+      "src": "./screens/minecraft/sparse_jungle.webp",
+      "url": "https://minecraft.wiki/w/File:Sparse_Jungle.png",
+      "image": "https://minecraft.wiki/images/Sparse_Jungle.png?1cf42",
+      "credit": "Uploaded by User-12316399 on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:stony_peaks": [
+    {
+      "src": "./screens/minecraft/stony_peaks.webp",
+      "url": "https://minecraft.wiki/w/File:Stony_Peaks.png",
+      "image": "https://minecraft.wiki/images/Stony_Peaks.png?302f3",
+      "credit": "Uploaded by MinecraftBedrockPlayer7 on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:stony_shore": [
+    {
+      "src": "./screens/minecraft/stony_shore.webp",
+      "url": "https://minecraft.wiki/w/File:Stony_Shore.png",
+      "image": "https://minecraft.wiki/images/Stony_Shore.png?05b90",
+      "credit": "Uploaded by Harri on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:sulfur_caves": [
+    {
+      "src": "./screens/minecraft/sulfur_caves.webp",
+      "url": "https://minecraft.wiki/w/File:Sulfur_Caves_Light.png",
+      "image": "https://minecraft.wiki/images/Sulfur_Caves_Light.png?68161",
+      "credit": "Uploaded by Mmewtwosaysbye on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:sunflower_plains": [
+    {
+      "src": "./screens/minecraft/sunflower_plains.webp",
+      "url": "https://minecraft.wiki/w/File:Sunflower_Plains.png",
+      "image": "https://minecraft.wiki/images/Sunflower_Plains.png?b3a9f",
+      "credit": "Uploaded by MinecraftBedrockPlayer7 on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:swamp": [
+    {
+      "src": "./screens/minecraft/swamp.webp",
+      "url": "https://minecraft.wiki/w/File:Swamp.png",
+      "image": "https://minecraft.wiki/images/Swamp.png?1581b",
+      "credit": "Uploaded by Harri on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:taiga": [
+    {
+      "src": "./screens/minecraft/taiga.webp",
+      "url": "https://minecraft.wiki/w/File:Taiga.png",
+      "image": "https://minecraft.wiki/images/Taiga.png?d3a69",
+      "credit": "Uploaded by Brandcraft on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:warm_ocean": [
+    {
+      "src": "./screens/minecraft/warm_ocean.webp",
+      "url": "https://minecraft.wiki/w/File:Warm_Ocean.png",
+      "image": "https://minecraft.wiki/images/Warm_Ocean.png?61641",
+      "credit": "Uploaded by MinecraftBedrockPlayer7 on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:windswept_forest": [
+    {
+      "src": "./screens/minecraft/windswept_forest.webp",
+      "url": "https://minecraft.wiki/w/File:Windswept_Forest.png",
+      "image": "https://minecraft.wiki/images/Windswept_Forest.png?d0b62",
+      "credit": "Uploaded by MinecraftBedrockPlayer7 on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:windswept_gravelly_hills": [
+    {
+      "src": "./screens/minecraft/windswept_gravelly_hills.webp",
+      "url": "https://minecraft.wiki/w/File:Windswept_Gravelly_Hills.png",
+      "image": "https://minecraft.wiki/images/Windswept_Gravelly_Hills.png?13893",
+      "credit": "Uploaded by Brandcraft on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:windswept_hills": [
+    {
+      "src": "./screens/minecraft/windswept_hills.webp",
+      "url": "https://minecraft.wiki/w/File:Windswept_Hills.png",
+      "image": "https://minecraft.wiki/images/Windswept_Hills.png?f6d08",
+      "credit": "Uploaded by Brandcraft on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:windswept_savanna": [
+    {
+      "src": "./screens/minecraft/windswept_savanna.webp",
+      "url": "https://minecraft.wiki/w/File:Windswept_Savanna.png",
+      "image": "https://minecraft.wiki/images/Windswept_Savanna.png?50f1a",
+      "credit": "Uploaded by User-12316399 on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:wooded_badlands": [
+    {
+      "src": "./screens/minecraft/wooded_badlands.webp",
+      "url": "https://minecraft.wiki/w/File:Wooded_Badlands_Plateau.png",
+      "image": "https://minecraft.wiki/images/Wooded_Badlands_Plateau.png?edfa1",
+      "credit": "Uploaded by Turki Hamdi on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "terralith:alpha_islands": [
+    {
+      "src": "./screens/terralith/alpha_islands.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:2021-09-03_01.04.14.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/6/61/2021-09-03_01.04.14.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Alpha_islands",
+      "credit": "Uploaded by Tera458 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:alpha_islands_winter": [
+    {
+      "src": "./screens/terralith/alpha_islands_winter.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:2021-12-19_17.12.59.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/3/3f/2021-12-19_17.12.59.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Alpha_islands_(winter)",
+      "credit": "Uploaded by Dr cracky on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:alpine_grove": [
+    {
+      "src": "./screens/terralith/alpine_grove.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Grove_3.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/b/b6/Grove_3.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Alpine_grove",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:alpine_highlands": [
+    {
+      "src": "./screens/terralith/alpine_highlands.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Alpine_highlands.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/5/51/Alpine_highlands.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Alpine_highlands",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    },
+    {
+      "src": "./screens/terralith/alpine_highlands-2.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:2022-07-30_15.25.59.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/4/41/2022-07-30_15.25.59.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Alpine_highlands",
+      "credit": "Uploaded by Interstellar Cow on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    },
+    {
+      "src": "./screens/terralith/alpine_highlands-3.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Alpine_highlands_3.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/1/12/Alpine_highlands_3.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Alpine_highlands",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    },
+    {
+      "src": "./screens/terralith/alpine_highlands-4.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Alpine_highlands_riverside.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/0/07/Alpine_highlands_riverside.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Alpine_highlands",
+      "credit": "Uploaded by Harrier on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:amethyst_canyon": [
+    {
+      "src": "./screens/terralith/amethyst_canyon.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Amethyst_canyon_2.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/3/3b/Amethyst_canyon_2.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Amethyst_canyon",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:amethyst_rainforest": [
+    {
+      "src": "./screens/terralith/amethyst_rainforest.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Amethyst_rainforest.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/8/80/Amethyst_rainforest.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Amethyst_rainforest",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    },
+    {
+      "src": "./screens/terralith/amethyst_rainforest-2.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Amethyst_rainforest_2.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/b/b0/Amethyst_rainforest_2.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Amethyst_rainforest",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    },
+    {
+      "src": "./screens/terralith/amethyst_rainforest-3.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:2021-12-19_19.02.28.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/5/59/2021-12-19_19.02.28.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Amethyst_rainforest",
+      "credit": "Uploaded by Dr cracky on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:ancient_sands": [
+    {
+      "src": "./screens/terralith/ancient_sands.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Ancient_sands.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/8/8e/Ancient_sands.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Ancient_sands",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    },
+    {
+      "src": "./screens/terralith/ancient_sands-2.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:2021-11-25_16.17.36.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/9/90/2021-11-25_16.17.36.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Ancient_sands",
+      "credit": "Uploaded by Tera458 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:arid_highlands": [
+    {
+      "src": "./screens/terralith/arid_highlands.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Arid_highlands.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/e/ef/Arid_highlands.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Arid_highlands",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    },
+    {
+      "src": "./screens/terralith/arid_highlands-2.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Arid_highlands_3.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/0/04/Arid_highlands_3.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Arid_highlands",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:ashen_savanna": [
+    {
+      "src": "./screens/terralith/ashen_savanna.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Ashen_Savannah.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/9/97/Ashen_Savannah.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Ashen_savanna",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:basalt_cliffs": [
+    {
+      "src": "./screens/terralith/basalt_cliffs.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Basalt_cliffs.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/5/59/Basalt_cliffs.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Basalt_cliffs",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:birch_taiga": [
+    {
+      "src": "./screens/terralith/birch_taiga.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Birch_taiga.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/8/84/Birch_taiga.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Birch_taiga",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:blooming_plateau": [
+    {
+      "src": "./screens/terralith/blooming_plateau.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Blooming_plateau_(2).png",
+      "image": "https://static.wikitide.net/stardustlabswiki/0/04/Blooming_plateau_%282%29.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Blooming_plateau",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:blooming_valley": [
+    {
+      "src": "./screens/terralith/blooming_valley.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Blooming_valley_1.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/e/eb/Blooming_valley_1.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Blooming_valley",
+      "credit": "Uploaded by Spence115 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    },
+    {
+      "src": "./screens/terralith/blooming_valley-2.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Blooming_valley_2.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/5/54/Blooming_valley_2.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Blooming_valley",
+      "credit": "Uploaded by Spence115 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    },
+    {
+      "src": "./screens/terralith/blooming_valley-3.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Blooming_valley_3.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/8/8b/Blooming_valley_3.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Blooming_valley",
+      "credit": "Uploaded by Spence115 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:brushland": [
+    {
+      "src": "./screens/terralith/brushland.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Brushland_4.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/1/1e/Brushland_4.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Brushland",
+      "credit": "Uploaded by Ddrs on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:bryce_canyon": [
+    {
+      "src": "./screens/terralith/bryce_canyon.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Bryce_canyon_(2).png",
+      "image": "https://static.wikitide.net/stardustlabswiki/a/ae/Bryce_canyon_%282%29.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Bryce_canyon",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    },
+    {
+      "src": "./screens/terralith/bryce_canyon-2.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Bryce_Canyon_1.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/6/67/Bryce_Canyon_1.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Bryce_canyon",
+      "credit": "Uploaded by MazeWave on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    },
+    {
+      "src": "./screens/terralith/bryce_canyon-3.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Bryce_Canyon_2.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/5/5d/Bryce_Canyon_2.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Bryce_canyon",
+      "credit": "Uploaded by MazeWave on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:caldera": [
+    {
+      "src": "./screens/terralith/caldera.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Caldera(2)_TL2.1.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/4/4e/Caldera%282%29_TL2.1.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Caldera",
+      "credit": "Uploaded by Ddrs on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:cave/deep_caves": [
+    {
+      "src": "./screens/terralith/cave/deep_caves.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/Deep_caves",
+      "image": "https://static.wikitide.net/stardustlabswiki/0/06/Deep_caves_terralith_v2.3.6%281.19.3%29.png",
+      "credit": "Ddrs • Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted",
+      "note": "Earlier Terralith release."
+    }
+  ],
+  "terralith:cave/desert_caves": [
+    {
+      "src": "./screens/terralith/cave/desert_caves.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/Desert_caves",
+      "image": "https://static.wikitide.net/stardustlabswiki/8/81/Desert_cave_entrance.png",
+      "credit": "Tera458 • Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted",
+      "note": "The original Desert Caves entrance, photographed in 2022. Terralith 3.0 reintroduced this biome with new features."
+    }
+  ],
+  "terralith:cave/frostfire_caves": [
+    {
+      "src": "./screens/terralith/cave/frostfire_caves.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/Frostfire_caves",
+      "image": "https://static.wikitide.net/stardustlabswiki/3/3a/Noelle_Frostfire_2023-01-02_02.42.01.png",
+      "credit": "Interstellar Cow • Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted",
+      "note": "Earlier Terralith release."
+    }
+  ],
+  "terralith:cave/fungal_caves": [
+    {
+      "src": "./screens/terralith/cave/fungal_caves.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/Fungal_caves",
+      "image": "https://static.wikitide.net/stardustlabswiki/8/85/Fungal_caves_with_waterfalls.png",
+      "credit": "Tera458 • Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted",
+      "note": "Earlier Terralith release."
+    }
+  ],
+  "terralith:cave/infested_caves": [
+    {
+      "src": "./screens/terralith/cave/infested_caves.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/Infested_caves",
+      "image": "https://static.wikitide.net/stardustlabswiki/d/d2/Open_infested_cave.png",
+      "credit": "Tera458 • Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted",
+      "note": "Earlier Terralith release."
+    }
+  ],
+  "terralith:cave/mantle_caves": [
+    {
+      "src": "./screens/terralith/cave/mantle_caves.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/Mantle_caves",
+      "image": "https://static.wikitide.net/stardustlabswiki/6/6f/Mantle_caves.png",
+      "credit": "Ezzo • Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted",
+      "note": "Earlier Terralith release."
+    }
+  ],
+  "terralith:cave/thermal_caves": [
+    {
+      "src": "./screens/terralith/cave/thermal_caves.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/Thermal_caves",
+      "image": "https://static.wikitide.net/stardustlabswiki/d/d2/Thermal_cave.png",
+      "credit": "Tera458 • Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted",
+      "note": "Earlier Terralith release."
+    }
+  ],
+  "terralith:cave/underground_jungle": [
+    {
+      "src": "./screens/terralith/cave/underground_jungle.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/Underground_jungle",
+      "image": "https://static.wikitide.net/stardustlabswiki/9/97/Underground_jungle_biome3.png",
+      "credit": "Tera458 • Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted",
+      "note": "Earlier Terralith release."
+    }
+  ],
+  "terralith:cloud_forest": [
+    {
+      "src": "./screens/terralith/cloud_forest.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Cloud_forest.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/1/15/Cloud_forest.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Cloud_forest",
+      "credit": "Uploaded by Pappardelle on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:cold_shrubland": [
+    {
+      "src": "./screens/terralith/cold_shrubland.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Cold_shrubland_pic1.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/c/c6/Cold_shrubland_pic1.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Cold_shrubland",
+      "credit": "Uploaded by Pappardelle on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:desert_canyon": [
+    {
+      "src": "./screens/terralith/desert_canyon.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Desert_canyon_Tera_(1).png",
+      "image": "https://static.wikitide.net/stardustlabswiki/b/b4/Desert_canyon_Tera_%281%29.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Desert_canyon",
+      "credit": "Uploaded by Tera458 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:desert_oasis": [
+    {
+      "src": "./screens/terralith/desert_oasis.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Desert_oasis_ground.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/4/44/Desert_oasis_ground.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Desert_oasis",
+      "credit": "Uploaded by Harrier on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    },
+    {
+      "src": "./screens/terralith/desert_oasis-2.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Desert_oasis.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/f/f5/Desert_oasis.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Desert_oasis",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    },
+    {
+      "src": "./screens/terralith/desert_oasis-3.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Lush_desert_4.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/9/9b/Lush_desert_4.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Desert_oasis",
+      "credit": "Uploaded by Harrier on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:desert_spires": [
+    {
+      "src": "./screens/terralith/desert_spires.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Desert_spires_tall.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/f/f0/Desert_spires_tall.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Desert_spires",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:emerald_peaks": [
+    {
+      "src": "./screens/terralith/emerald_peaks.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:2023-06-06_12.58.23.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/3/39/2023-06-06_12.58.23.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Emerald_peaks",
+      "credit": "Uploaded by Tera458 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:forested_highlands": [
+    {
+      "src": "./screens/terralith/forested_highlands.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Forested_highlands.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/d/d5/Forested_highlands.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Forested_highlands",
+      "credit": "Uploaded by Tera458 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:fractured_savanna": [
+    {
+      "src": "./screens/terralith/fractured_savanna.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Fractured_savanna_459.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/8/8b/Fractured_savanna_459.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Fractured_savanna",
+      "credit": "Uploaded by Tera458 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:frozen_cliffs": [
+    {
+      "src": "./screens/terralith/frozen_cliffs.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Frozen_cliff.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/e/e8/Frozen_cliff.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Frozen_cliffs",
+      "credit": "Uploaded by Spence115 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:glacial_chasm": [
+    {
+      "src": "./screens/terralith/glacial_chasm.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Glacial_chasm_458.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/1/1d/Glacial_chasm_458.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Glacial_chasm",
+      "credit": "Uploaded by Tera458 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:granite_cliffs": [
+    {
+      "src": "./screens/terralith/granite_cliffs.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Granite_cliffs.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/4/4e/Granite_cliffs.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Granite_cliffs",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:gravel_beach": [
+    {
+      "src": "./screens/terralith/gravel_beach.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Gravel_beach_2.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/c/cf/Gravel_beach_2.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Gravel_beach",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:gravel_desert": [
+    {
+      "src": "./screens/terralith/gravel_desert.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Gravel_desert_(2).png",
+      "image": "https://static.wikitide.net/stardustlabswiki/6/65/Gravel_desert_%282%29.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Gravel_desert",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:haze_mountain": [
+    {
+      "src": "./screens/terralith/haze_mountain.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Haze_mountains_aerial.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/8/8e/Haze_mountains_aerial.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Haze_mountain",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:highlands": [
+    {
+      "src": "./screens/terralith/highlands.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:2021-12-06_10.22.01.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/5/5d/2021-12-06_10.22.01.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Highlands",
+      "credit": "Uploaded by Tera458 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:hot_shrubland": [
+    {
+      "src": "./screens/terralith/hot_shrubland.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Hot_shrubland_no_shader.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/b/b4/Hot_shrubland_no_shader.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Hot_shrubland",
+      "credit": "Uploaded by Magirok on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:ice_marsh": [
+    {
+      "src": "./screens/terralith/ice_marsh.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Ice_marsh.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/4/42/Ice_marsh.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Ice_marsh",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:jungle_mountains": [
+    {
+      "src": "./screens/terralith/jungle_mountains.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Jungle_mountains.jpg",
+      "image": "https://static.wikitide.net/stardustlabswiki/1/18/Jungle_mountains.jpg",
+      "article": "https://stardustlabs.miraheze.org/wiki/Jungle_mountains",
+      "credit": "Uploaded by I am Merp on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:lavender_forest": [
+    {
+      "src": "./screens/terralith/lavender_forest.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:2022-02-21_13.56.58.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/a/ae/2022-02-21_13.56.58.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Lavender_forest",
+      "credit": "Uploaded by Tera458 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:lavender_valley": [
+    {
+      "src": "./screens/terralith/lavender_valley.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Lavendervalleysplatus.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/b/b1/Lavendervalleysplatus.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Lavender_valley",
+      "credit": "Uploaded by LimeSplatus on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:lush_desert": [
+    {
+      "src": "./screens/terralith/lush_desert.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Lush_desert.jpg",
+      "image": "https://static.wikitide.net/stardustlabswiki/8/88/Lush_desert.jpg",
+      "article": "https://stardustlabs.miraheze.org/wiki/Lush_desert",
+      "credit": "Uploaded by Tera458 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:lush_valley": [
+    {
+      "src": "./screens/terralith/lush_valley.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Lush_valley_and_river.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/6/62/Lush_valley_and_river.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Lush_valley",
+      "credit": "Uploaded by Magirok on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:mirage_isles": [
+    {
+      "src": "./screens/terralith/mirage_isles.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:MI1_terralith_v2.0.12_seed-2354615489539600950_cords-_625_-2175.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/0/0f/MI1_terralith_v2.0.12_seed-2354615489539600950_cords-_625_-2175.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Mirage_isles",
+      "credit": "Uploaded by Ddrs on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:moonlight_grove": [
+    {
+      "src": "./screens/terralith/moonlight_grove.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Moonlight_grove_Tera_(4).png",
+      "image": "https://static.wikitide.net/stardustlabswiki/6/67/Moonlight_grove_Tera_%284%29.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Moonlight_grove",
+      "credit": "Uploaded by Tera458 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    },
+    {
+      "src": "./screens/terralith/moonlight_grove-2.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Moonlight_grove_Tera_(1).png",
+      "image": "https://static.wikitide.net/stardustlabswiki/4/41/Moonlight_grove_Tera_%281%29.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Moonlight_grove",
+      "credit": "Uploaded by Tera458 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    },
+    {
+      "src": "./screens/terralith/moonlight_grove-3.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Moonlight_grove_Tera_(5).png",
+      "image": "https://static.wikitide.net/stardustlabswiki/e/e9/Moonlight_grove_Tera_%285%29.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Moonlight_grove",
+      "credit": "Uploaded by Tera458 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:moonlight_valley": [
+    {
+      "src": "./screens/terralith/moonlight_valley.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Moonlight_valley_waterfalls.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/1/15/Moonlight_valley_waterfalls.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Moonlight_valley",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:orchid_swamp": [
+    {
+      "src": "./screens/terralith/orchid_swamp.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Orchid_swamp.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/a/a7/Orchid_swamp.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Orchid_swamp",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:painted_mountains": [
+    {
+      "src": "./screens/terralith/painted_mountains.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Painted_Mountains_forgorcredit.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/5/50/Painted_Mountains_forgorcredit.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Painted_mountains",
+      "credit": "Uploaded by Tera458 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:red_oasis": [
+    {
+      "src": "./screens/terralith/red_oasis.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Red_oasis_3.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/5/57/Red_oasis_3.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Red_oasis",
+      "credit": "Uploaded by Spence115 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:rocky_jungle": [
+    {
+      "src": "./screens/terralith/rocky_jungle.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Rocky_jungle_Tera_(2).png",
+      "image": "https://static.wikitide.net/stardustlabswiki/d/df/Rocky_jungle_Tera_%282%29.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Rocky_jungle",
+      "credit": "Uploaded by Tera458 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:rocky_mountains": [
+    {
+      "src": "./screens/terralith/rocky_mountains.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Rocky_mountains.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/0/03/Rocky_mountains.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Rocky_mountains",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:rocky_shrubland": [
+    {
+      "src": "./screens/terralith/rocky_shrubland.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Rocky_shrubland_Tera_(2).png",
+      "image": "https://static.wikitide.net/stardustlabswiki/d/db/Rocky_shrubland_Tera_%282%29.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Rocky_shrubland",
+      "credit": "Uploaded by Tera458 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:sakura_grove": [
+    {
+      "src": "./screens/terralith/sakura_grove.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Sakura_grove.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/a/a8/Sakura_grove.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Sakura_grove",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:sakura_valley": [
+    {
+      "src": "./screens/terralith/sakura_valley.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:2022-02-21_17.30.13.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/4/4d/2022-02-21_17.30.13.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Sakura_valley",
+      "credit": "Uploaded by Tera458 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:sandstone_valley": [
+    {
+      "src": "./screens/terralith/sandstone_valley.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Sandstone_valley_Tera_(1).png",
+      "image": "https://static.wikitide.net/stardustlabswiki/7/7d/Sandstone_valley_Tera_%281%29.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Sandstone_valley",
+      "credit": "Uploaded by Tera458 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:savanna_badlands": [
+    {
+      "src": "./screens/terralith/savanna_badlands.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Savana_badlands_458.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/0/06/Savana_badlands_458.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Savanna_badlands",
+      "credit": "Uploaded by Tera458 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:savanna_slopes": [
+    {
+      "src": "./screens/terralith/savanna_slopes.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Savanna_slopes1.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/f/f1/Savanna_slopes1.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Savanna_slopes",
+      "credit": "Uploaded by WhisperWhite on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:scarlet_mountains": [
+    {
+      "src": "./screens/terralith/scarlet_mountains.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:2023-06-06_12.33.01.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/e/e6/2023-06-06_12.33.01.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Scarlet_mountains",
+      "credit": "Uploaded by Tera458 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:shield": [
+    {
+      "src": "./screens/terralith/shield.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Shield_458.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/9/91/Shield_458.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Shield",
+      "credit": "Uploaded by Tera458 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:shield_clearing": [
+    {
+      "src": "./screens/terralith/shield_clearing.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Shield_clearing_(2).png",
+      "image": "https://static.wikitide.net/stardustlabswiki/b/b6/Shield_clearing_%282%29.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Shield_clearing",
+      "credit": "Uploaded by Tera458 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:shrubland": [
+    {
+      "src": "./screens/terralith/shrubland.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Shrubland_river.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/0/02/Shrubland_river.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Shrubland",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:siberian_grove": [
+    {
+      "src": "./screens/terralith/siberian_grove.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Siberian_grove_2.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/0/02/Siberian_grove_2.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Siberian_grove",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:siberian_taiga": [
+    {
+      "src": "./screens/terralith/siberian_taiga.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Siberian_taiga_4.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/d/d5/Siberian_taiga_4.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Siberian_taiga",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:skylands_autumn": [
+    {
+      "src": "./screens/terralith/skylands_autumn.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:2023-04-30_15.06.11.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/a/a8/2023-04-30_15.06.11.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Skylands_(autumn)",
+      "credit": "Uploaded by Tera458 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:skylands_spring": [
+    {
+      "src": "./screens/terralith/skylands_spring.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Skylands_spring_aerial.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/a/a9/Skylands_spring_aerial.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Skylands_(spring)",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:skylands_summer": [
+    {
+      "src": "./screens/terralith/skylands_summer.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Skylands_summer.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/0/0e/Skylands_summer.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Skylands_(summer)",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    },
+    {
+      "src": "./screens/terralith/skylands_summer-2.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Skyland_summer.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/4/41/Skyland_summer.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Skylands_(summer)",
+      "credit": "Uploaded by Pappardelle on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:skylands_winter": [
+    {
+      "src": "./screens/terralith/skylands_winter.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Skylands_winter.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/f/f6/Skylands_winter.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Skylands_(winter)",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    },
+    {
+      "src": "./screens/terralith/skylands_winter-2.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Skylands_winter_6.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/8/89/Skylands_winter_6.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Skylands_(winter)",
+      "credit": "Uploaded by Harrier on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:snowy_badlands": [
+    {
+      "src": "./screens/terralith/snowy_badlands.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Snowy_badlands_hill.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/6/6e/Snowy_badlands_hill.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Snowy_badlands",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:snowy_cherry_grove": [
+    {
+      "src": "./screens/terralith/snowy_cherry_grove.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:2023-06-06_12.35.04.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/f/f4/2023-06-06_12.35.04.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Snowy_cherry_grove",
+      "credit": "Uploaded by Tera458 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    },
+    {
+      "src": "./screens/terralith/snowy_cherry_grove-2.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:2023-06-06_13.03.00.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/4/47/2023-06-06_13.03.00.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Snowy_cherry_grove",
+      "credit": "Uploaded by Tera458 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:snowy_maple_forest": [
+    {
+      "src": "./screens/terralith/snowy_maple_forest.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Snowy_maple_forest.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/d/dd/Snowy_maple_forest.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Snowy_maple_forest",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:snowy_shield": [
+    {
+      "src": "./screens/terralith/snowy_shield.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Shield_459.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/7/75/Shield_459.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Snowy_shield",
+      "credit": "Uploaded by Tera458 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:steppe": [
+    {
+      "src": "./screens/terralith/steppe.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Steppe_3.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/4/4a/Steppe_3.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Steppe",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:stony_spires": [
+    {
+      "src": "./screens/terralith/stony_spires.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Stony_spires_evening_2.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/8/81/Stony_spires_evening_2.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Stony_spires",
+      "credit": "Uploaded by Magirok on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:temperate_highlands": [
+    {
+      "src": "./screens/terralith/temperate_highlands.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Temperate_highlands.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/e/e2/Temperate_highlands.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Temperate_highlands",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:tropical_jungle": [
+    {
+      "src": "./screens/terralith/tropical_jungle.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Tropical_jungle_mountains.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/5/52/Tropical_jungle_mountains.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Tropical_jungle",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    },
+    {
+      "src": "./screens/terralith/tropical_jungle-2.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Tropical_jungle_aerial.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/8/8f/Tropical_jungle_aerial.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Tropical_jungle",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:valley_clearing": [
+    {
+      "src": "./screens/terralith/valley_clearing.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Valley_clearing_2.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/8/84/Valley_clearing_2.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Valley_clearing",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    },
+    {
+      "src": "./screens/terralith/valley_clearing-2.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Valley_clearing_3.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/1/15/Valley_clearing_3.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Valley_clearing",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:volcanic_crater": [
+    {
+      "src": "./screens/terralith/volcanic_crater.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Volcanic_crater(3)_TL2.1.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/8/84/Volcanic_crater%283%29_TL2.1.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Volcanic_crater",
+      "credit": "Uploaded by Ddrs on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:volcanic_peaks": [
+    {
+      "src": "./screens/terralith/volcanic_peaks.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Volcanic_peaks_savanna2.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/e/e5/Volcanic_peaks_savanna2.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Volcanic_peaks",
+      "credit": "Uploaded by WhisperWhite on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    },
+    {
+      "src": "./screens/terralith/volcanic_peaks-2.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Volcanic_peak_and_crater_in_the_middle_of_a_jungle.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/1/1a/Volcanic_peak_and_crater_in_the_middle_of_a_jungle.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Volcanic_peaks",
+      "credit": "Uploaded by Tera458 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:warm_river": [
+    {
+      "src": "./screens/terralith/warm_river.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Warm_river_Tera.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/7/7e/Warm_river_Tera.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Warm_river",
+      "credit": "Uploaded by Tera458 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:warped_mesa": [
+    {
+      "src": "./screens/terralith/warped_mesa.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Warped_mesa_2.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/f/fa/Warped_mesa_2.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Warped_mesa",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:white_cliffs": [
+    {
+      "src": "./screens/terralith/white_cliffs.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:White_cliffs.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/9/96/White_cliffs.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/White_cliffs",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:white_mesa": [
+    {
+      "src": "./screens/terralith/white_mesa.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:2023-04-30_00.40.29.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/2/2c/2023-04-30_00.40.29.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/White_mesa",
+      "credit": "Uploaded by Tera458 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:windswept_spires": [
+    {
+      "src": "./screens/terralith/windswept_spires.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Windswept_spires_lower.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/d/df/Windswept_spires_lower.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Windswept_spires",
+      "credit": "Uploaded by Magirok on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:wintry_forest": [
+    {
+      "src": "./screens/terralith/wintry_forest.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Wintry_forest.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/a/aa/Wintry_forest.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Wintry_forest",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:wintry_lowlands": [
+    {
+      "src": "./screens/terralith/wintry_lowlands.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:2022-03-04_18.53.31.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/c/cb/2022-03-04_18.53.31.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Wintry_lowlands",
+      "credit": "Uploaded by Pappardelle on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:yellowstone": [
+    {
+      "src": "./screens/terralith/yellowstone.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Yellowstone_458.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/5/56/Yellowstone_458.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Yellowstone",
+      "credit": "Uploaded by Tera458 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    },
+    {
+      "src": "./screens/terralith/yellowstone-2.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Yellowstone_aerial.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/e/eb/Yellowstone_aerial.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Yellowstone",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    },
+    {
+      "src": "./screens/terralith/yellowstone-3.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Yellowstone_riverside.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/e/e9/Yellowstone_riverside.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Yellowstone",
+      "credit": "Uploaded by Harrier on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:yosemite_cliffs": [
+    {
+      "src": "./screens/terralith/yosemite_cliffs.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Yosemite_cliffs_sunset.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/1/11/Yosemite_cliffs_sunset.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Yosemite_cliffs",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    },
+    {
+      "src": "./screens/terralith/yosemite_cliffs-2.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Yosemite_cliffs_sample.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/b/b3/Yosemite_cliffs_sample.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Yosemite_cliffs",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    },
+    {
+      "src": "./screens/terralith/yosemite_cliffs-3.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Yosemite_cliffs_clouds.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/3/3b/Yosemite_cliffs_clouds.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Yosemite_cliffs",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "terralith:yosemite_lowlands": [
+    {
+      "src": "./screens/terralith/yosemite_lowlands.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Yosemite_lowlands.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/a/a7/Yosemite_lowlands.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Yosemite_lowlands",
+      "credit": "Uploaded by Ezzo on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ]
+}

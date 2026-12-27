@@ -1,0 +1,272 @@
+{
+  "nullscape:crystal_peaks": [
+    {
+      "src": "./screens/nullscape/crystal_peaks.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Crystal_Peaks_(Cero).png",
+      "image": "https://static.wikitide.net/stardustlabswiki/d/dd/Crystal_Peaks_%28Cero%29.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Crystal_peaks",
+      "credit": "Uploaded by Ceronoid on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    },
+    {
+      "src": "./screens/nullscape/crystal_peaks-2.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Crystal_Peaks_2_(Cero).png",
+      "image": "https://static.wikitide.net/stardustlabswiki/6/60/Crystal_Peaks_2_%28Cero%29.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Crystal_peaks",
+      "credit": "Uploaded by Ceronoid on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "minecraft:end_highlands": [
+    {
+      "src": "./screens/minecraft/end_highlands.webp",
+      "url": "https://minecraft.wiki/w/File:End_Highlands.png",
+      "image": "https://minecraft.wiki/images/End_Highlands.png?b5640",
+      "credit": "Uploaded by Goro488 on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "nullscape:infestation": [
+    {
+      "src": "./screens/nullscape/infestation.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Infestation.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/e/e9/Infestation.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Infestation",
+      "credit": "Uploaded by SKXLOR on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    },
+    {
+      "src": "./screens/nullscape/infestation-2.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Infestation_Ship.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/3/31/Infestation_Ship.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Infestation",
+      "credit": "Uploaded by SKXLOR on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "nullscape:shadowlands": [
+    {
+      "src": "./screens/nullscape/shadowlands.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:2022-06-26_19.36.14.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/4/45/2022-06-26_19.36.14.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Shadowlands",
+      "credit": "Uploaded by Tera458 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    },
+    {
+      "src": "./screens/nullscape/shadowlands-2.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Shadowlands_(Cero).png",
+      "image": "https://static.wikitide.net/stardustlabswiki/5/51/Shadowlands_%28Cero%29.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Shadowlands",
+      "credit": "Uploaded by Ceronoid on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "minecraft:small_end_islands": [
+    {
+      "src": "./screens/minecraft/small_end_islands.webp",
+      "url": "https://minecraft.wiki/w/File:Small_End_Islands.png",
+      "image": "https://minecraft.wiki/images/Small_End_Islands.png?20554",
+      "credit": "Uploaded by Ultsppi on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:the_end": [
+    {
+      "src": "./screens/minecraft/the_end.webp",
+      "url": "https://minecraft.wiki/w/File:The_End.png",
+      "image": "https://minecraft.wiki/images/The_End.png?1fea3",
+      "credit": "Uploaded by RedX on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "nullscape:void_barrens": [
+    {
+      "src": "./screens/nullscape/void_barrens.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Nullscape_terrain_Tera_02.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/0/07/Nullscape_terrain_Tera_02.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Void_barrens",
+      "credit": "Uploaded by Tera458 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    },
+    {
+      "src": "./screens/nullscape/void_barrens-2.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Void_barrens.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/f/fb/Void_barrens.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Void_barrens",
+      "credit": "Uploaded by StrangerDanger on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "incendium:ash_barrens": [
+    {
+      "src": "./screens/incendium/ash_barrens.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Ash_barrens_tera_(2).png",
+      "image": "https://static.wikitide.net/stardustlabswiki/7/73/Ash_barrens_tera_%282%29.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Ash_barrens",
+      "credit": "Uploaded by Tera458 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    },
+    {
+      "src": "./screens/incendium/ash_barrens-2.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:2022-03-04_23.09.47.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/a/ac/2022-03-04_23.09.47.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Ash_barrens",
+      "credit": "Uploaded by Pappardelle on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "minecraft:basalt_deltas": [
+    {
+      "src": "./screens/minecraft/basalt_deltas.webp",
+      "url": "https://minecraft.wiki/w/File:Basalt_Deltas.png",
+      "image": "https://minecraft.wiki/images/Basalt_Deltas.png?7175c",
+      "credit": "Uploaded by Skullfury on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "minecraft:crimson_forest": [
+    {
+      "src": "./screens/minecraft/crimson_forest.webp",
+      "url": "https://minecraft.wiki/w/File:Crimson_Forest.png",
+      "image": "https://minecraft.wiki/images/Crimson_Forest.png?d2a03",
+      "credit": "Uploaded by Skullfury on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "incendium:infernal_dunes": [
+    {
+      "src": "./screens/incendium/infernal_dunes.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Infernal_dunes_tera.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/5/5f/Infernal_dunes_tera.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Infernal_dunes",
+      "credit": "Uploaded by Tera458 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    },
+    {
+      "src": "./screens/incendium/infernal_dunes-2.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:2022-03-04_22.51.05.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/3/32/2022-03-04_22.51.05.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Infernal_dunes",
+      "credit": "Uploaded by Pappardelle on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "incendium:inverted_forest": [
+    {
+      "src": "./screens/incendium/inverted_forest.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Inverted_forest_tera_(1).png",
+      "image": "https://static.wikitide.net/stardustlabswiki/5/52/Inverted_forest_tera_%281%29.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Inverted_forest",
+      "credit": "Uploaded by Tera458 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    },
+    {
+      "src": "./screens/incendium/inverted_forest-2.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Inverted_Forest_2.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/d/de/Inverted_Forest_2.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Inverted_forest",
+      "credit": "Uploaded by MazeWave on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "incendium:magma_marsh": [
+    {
+      "src": "./screens/incendium/magma_marsh.webp",
+      "url": "https://modrinth.com/mod/incendium/gallery",
+      "image": "https://cdn.modrinth.com/data/q9hZRo4d/images/1e4d280ae141b5fa78c8949f46c5cb882e469ed1.jpeg",
+      "credit": "Stardust Labs · Incendium gallery on Modrinth",
+      "license": "© Stardust Labs · Minecraft imagery © Mojang Studios"
+    }
+  ],
+  "minecraft:nether_wastes": [
+    {
+      "src": "./screens/minecraft/nether_wastes.webp",
+      "url": "https://minecraft.wiki/w/File:Nether_Wastes.png",
+      "image": "https://minecraft.wiki/images/Nether_Wastes.png?733e6",
+      "credit": "Uploaded by MinecraftBedrockPlayer7 on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "incendium:quartz_flats": [
+    {
+      "src": "./screens/incendium/quartz_flats.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:IC5.0.2a_quartz_flats.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/2/25/IC5.0.2a_quartz_flats.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Quartz_flats",
+      "credit": "Uploaded by Ddrs on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    },
+    {
+      "src": "./screens/incendium/quartz_flats-2.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:2022-03-04_22.47.15.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/3/33/2022-03-04_22.47.15.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Quartz_flats",
+      "credit": "Uploaded by Pappardelle on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "minecraft:soul_sand_valley": [
+    {
+      "src": "./screens/minecraft/soul_sand_valley.webp",
+      "url": "https://minecraft.wiki/w/File:Soul_Sand_Valley.png",
+      "image": "https://minecraft.wiki/images/Soul_Sand_Valley.png?5866e",
+      "credit": "Uploaded by Skullfury on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "incendium:toxic_heap": [
+    {
+      "src": "./screens/incendium/toxic_heap.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:2022-03-04_23.13.34.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/f/fd/2022-03-04_23.13.34.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Toxic_heap",
+      "credit": "Uploaded by Pappardelle on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    },
+    {
+      "src": "./screens/incendium/toxic_heap-2.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Toxic_heap_tera_(1).png",
+      "image": "https://static.wikitide.net/stardustlabswiki/8/88/Toxic_heap_tera_%281%29.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Toxic_heap",
+      "credit": "Uploaded by Tera458 on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ],
+  "incendium:voltaic_heap": [
+    {
+      "src": "./screens/incendium/voltaic_heap.webp",
+      "url": "https://modrinth.com/mod/incendium/gallery",
+      "image": "https://cdn.modrinth.com/data/q9hZRo4d/images/1929dea9d374986d7f460e8daa38495d8bcd7541.png",
+      "credit": "Stardust Labs · Incendium gallery on Modrinth",
+      "license": "© Stardust Labs · Minecraft imagery © Mojang Studios"
+    }
+  ],
+  "minecraft:warped_forest": [
+    {
+      "src": "./screens/minecraft/warped_forest.webp",
+      "url": "https://minecraft.wiki/w/File:Warped_Forest.png",
+      "image": "https://minecraft.wiki/images/Warped_Forest.png?87af1",
+      "credit": "Uploaded by Skullfury on Minecraft Wiki · © Mojang Studios",
+      "license": "Minecraft Usage Guidelines"
+    }
+  ],
+  "incendium:withered_forest": [
+    {
+      "src": "./screens/incendium/withered_forest.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:Withered_Forest.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/4/4f/Withered_Forest.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Withered_forest",
+      "credit": "Uploaded by MazeWave on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    },
+    {
+      "src": "./screens/incendium/withered_forest-2.webp",
+      "url": "https://stardustlabs.miraheze.org/wiki/File:2022-03-04_22.59.42.png",
+      "image": "https://static.wikitide.net/stardustlabswiki/4/48/2022-03-04_22.59.42.png",
+      "article": "https://stardustlabs.miraheze.org/wiki/Withered_forest",
+      "credit": "Uploaded by Pappardelle on Stardust Labs Wiki",
+      "license": "CC BY-SA 4.0 unless otherwise noted"
+    }
+  ]
+}

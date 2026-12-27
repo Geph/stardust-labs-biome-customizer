@@ -1,0 +1,28 @@
+{
+  "name": "stardust-labs-biome-customizer",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "standalone": "node scripts/standalone.mjs",
+    "preview": "vite preview",
+    "test": "node --test tests/*.test.js",
+    "test:ui": "playwright test",
+    "portable": "node scripts/standalone.mjs --portable"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.2.5",
+    "@fontsource/jersey-10": "^5.2.5",
+    "fflate": "0.8.2",
+    "lucide-react": "0.564.0",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.56.1",
+    "vite": "^7.3.1"
+  },
+  "license": "MIT"
+}

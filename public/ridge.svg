@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 88" preserveAspectRatio="none" shape-rendering="crispEdges">
+<defs>
+ <path id="pine" d="M-2 0h4v-10h10v-4H9v-4H6v-4h4v-4H7v-4H4v-4h3v-4H4v-5H2v-6h-4v6h-2v5h-3v4h3v4h-3v4h-3v4h4v4h-3v4h-3v4h10z"/>
+ <g id="grove"><use href="#pine" transform="translate(2 1) scale(.65)"/><use href="#pine" transform="translate(28 0) scale(1.25)"/><use href="#pine" transform="translate(47 2) scale(.8)"/><use href="#pine" transform="translate(62 2) scale(.5)"/><use href="#pine" x="77"/><use href="#pine" transform="translate(92 0) scale(.68)"/></g>
+</defs>
+<path fill="#396453" d="M0 88V58h70v-5h13v-4h14v-7h11v-6h12v-6h9v7h10v5h9v4h18v5h15v4h11v-6h11v-7h9v-6h12v-6h9v-6h12v8h8v5h10v5h8v-6h10v-6h9v-5h7v-5h7v-8h12v8h8v4h7v7h13v4h6v6h12v8h18v-8h9v-5h8v-7h13v6h10v7h12v6h14v7h124v32Z"/>
+<path fill="#4b7861" d="M277 36h4v-6h9v-5h7v-5h7v-8h12v8h8v4h7v7h13v4h-15v-5h-8v-4h-8v6h-11v-6h-5v7h-12v3z"/>
+<g fill="#264d3e"><path d="M0 88V58h111v5h60v-6h40v-5h25v4h18v5h38v4h51v-6h26v-7h26v-4h24v5h58v6h83v29Z"/><use href="#grove" transform="translate(40,76) scale(.82)"/><use href="#grove" transform="translate(120,68) scale(.38)"/><use href="#grove" transform="translate(163,64) scale(.52)"/><use href="#grove" transform="translate(222,63) scale(.37)"/><use href="#grove" transform="translate(350,64) scale(.48)"/><use href="#grove" transform="translate(400,62) scale(.75)"/></g>
+<g fill="#102f28"><use href="#grove" transform="translate(7,93) scale(1.38)"/><use href="#grove" transform="translate(122,98) scale(.97)"/><use href="#grove" transform="translate(209,97) scale(.46)"/><use href="#grove" transform="translate(250,98) scale(.63)"/><use href="#grove" transform="translate(303,99) scale(.6)"/><use href="#grove" transform="translate(355,99) scale(1.12)"/><use href="#grove" transform="translate(450,98) scale(1.5)"/><path d="M0 88V68h90v7h64v4h52v6h112v-5h81v-5h20v-6h141v19Z"/></g>
+</svg>
