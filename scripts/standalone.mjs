@@ -109,6 +109,8 @@ html = html.replace('</body>', () => [...archives, ...images, credits, '</body>'
 if (portable && /<script[^>]+(?:data-screen=|id="archive-|type="application\/octet-stream")/.test(html))
   throw Error('Unexpected embedded resources in public build')
 writeFileSync(destination, html)
+// GitHub Pages serves /docs on main. Only publish the checked, linked edition.
+if (portable) writeFileSync('docs/index.html', html)
 console.log(
-  `Wrote ${destination} (${(Buffer.byteLength(html) / 1e6).toFixed(1)} MB) (${portable ? 'linked resources' : 'personal build'}).`,
+  `Wrote ${destination}${portable ? ' and docs/index.html' : ''} (${(Buffer.byteLength(html) / 1e6).toFixed(1)} MB) (${portable ? 'linked resources' : 'personal build'}).`,
 )

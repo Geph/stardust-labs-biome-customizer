@@ -1,6 +1,6 @@
 # Biome Customizer for Stardust Labs packs
 
-**[Download Biome Customizer](https://github.com/Geph/stardust-labs-biome-customizer/raw/refs/heads/main/Biome%20Customizer.html)** · **[Visit Stardust Labs](https://www.stardustlabs.net/)**
+**[Open Biome Customizer](https://geph.github.io/stardust-labs-biome-customizer/)** · [Download the HTML file](https://github.com/Geph/stardust-labs-biome-customizer/raw/refs/heads/main/Biome%20Customizer.html) · [Visit Stardust Labs](https://www.stardustlabs.net/)
 
 Pick exactly which biomes Minecraft Java Edition can generate in the Overworld, Nether and End. Save favorite combinations, explore a model of each dimension and export a companion datapack for one dimension or all three.
 
@@ -12,7 +12,7 @@ Pick exactly which biomes Minecraft Java Edition can generate in the Overworld, 
 
 ## Make a datapack
 
-1. Download **Biome Customizer.html** and open it in a modern browser. If GitHub shows the file, use **Download raw file**. No local server or installation is needed. An internet connection loads gallery images and original releases. If an archive download fails, choose the matching ZIP, JAR or EXTRACT_ME bundle in the app.
+1. [Open the web app](https://geph.github.io/stardust-labs-biome-customizer/) or download **Biome Customizer.html** and open it in a modern browser. The app loads screenshots and original releases over the internet. If an archive download fails, choose the matching ZIP, JAR or EXTRACT_ME bundle in the app. The website and downloaded file store selections separately.
 2. Select the Minecraft version in the header. Each version remembers your choices separately. Choose a dimension, then start with a preset or **Clear all**. Click a card to add or remove it. For a single-biome world, keep just one card selected.
 3. Press `/` to search. Try “lava”, “pink” or “crystal”. Open a card’s expand icon for screenshots, credits and its biome ID. **Filters** includes source, selection status and bulk selection. **Use my screenshot** stores an image in your browser only.
 4. Drag the model to rotate it, or open the **Biome map** and hover over a region. On small screens, use **World preview** at the bottom.
@@ -46,7 +46,7 @@ The gallery links to in-game screenshots from the [Stardust Labs Wiki](https://s
 Use Node.js 22.12 or newer. Run `npm ci` and then `npm run dev`. The app processes archives in the browser. Selections, imported archives and personal screenshots are never uploaded.
 
 - `npm run build` writes a static site to `dist/`.
-- `npm run portable` rebuilds the public HTML with links to the original resources. Commit this file after source changes.
+- `npm run portable` rebuilds both `Biome Customizer.html` and `docs/index.html` with links to the original resources. Commit both files after source changes. GitHub Pages publishes the `/docs` folder on `main`.
 - `npm test` runs the generator, catalog, map and preview tests. For browser checks, run `npx playwright install chromium` and then `npm run test:ui`. The default tests use synthetic data when the originals are unavailable.
 - For optional archive checks, place the matching original releases under `.local/` as `3.0.0.zip`, `2.6.5.zip`, `incendium-26.3.zip`, `incendium-26.4.zip`, `nullscape-26.3.zip` and `nullscape-26.4.zip`. The same Incendium ZIP works for both. The Nullscape ZIPs differ.
 - `npm run standalone` embeds those local generation tables for personal use. It also embeds local WebP previews if the complete gallery exists under `public/screens/`. This personal build is excluded from Git.
