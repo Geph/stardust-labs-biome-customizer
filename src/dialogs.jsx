@@ -79,7 +79,7 @@ export function Details({ biome, included, toggle, close }) {
         {!shot && <span>You can add a screenshot from your world.</span>}
         {shot?.image && (
           <a href={shot.image} target="_blank" rel="noreferrer">
-            Original <ArrowUpRight />
+            {shot.field ? 'Open photo' : 'Original'} <ArrowUpRight />
           </a>
         )}
       </div>
@@ -284,8 +284,9 @@ export function Guide({ close, version, project }) {
       </p>
       <h3>Read the preview</h3>
       <p>
-        Open the expand icon on a card for its screenshot and credits. Versions, seeds and shaders vary. A
-        screenshot you add stays in this browser and never goes in the ZIP.
+        Expand a card to see its Minecraft screenshot, game version and seed. The arrows show additional views
+        where available. Wiki and gallery photos may use other releases or shaders. A screenshot you add stays
+        in this browser and never goes in the ZIP.
       </p>
       <p>
         The 3D model samples up to ten choices. The biome map compares simulated climates against the original

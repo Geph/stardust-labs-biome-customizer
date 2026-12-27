@@ -35,18 +35,23 @@ const archives = portable
   : await Promise.all(
       Object.keys(versions).flatMap((v) => Object.keys(projects).map((p) => embeddedArchive(v, p))),
     )
-const images =
-  portable || !existsSync('public/screens')
-    ? []
-    : Array.from(galleries.values())
-        .flat()
-        .map(({ src }) => {
-          if (!/^\.\/screens\/[\w/-]+\.webp$/.test(src)) throw new Error(`Unexpected image source: ${src}`)
-          const bytes = readFileSync('public/' + src)
-          return `<script type="application/octet-stream" data-screen="${src}">${base64(bytes)}</script>`
-        })
+const images = []
+const localWiki = !portable && existsSync('public/screens')
+for (const photos of galleries.values()) {
+  for (const { src, field } of photos) {
+    if (!field && !localWiki) continue
+    const pattern = field ? /^\.\/field\/\w+\.webp$/ : /^\.\/screens\/[\w/-]+\.webp$/
+    if (!pattern.test(src)) throw new Error(`Unexpected image source: ${src}`)
+    const path = (field ? 'docs/' : 'public/') + src
+    if (!existsSync(path)) throw new Error(`Missing screenshot: ${path}`)
+    if (!portable) {
+      images.push(`<script type="application/octet-stream" data-screen="${src}">${base64(readFileSync(path))}</script>`)
+    }
+  }
+}
 
 const { output } = await build({
+  define: { 'import.meta.env.VITE_EMBED_FIELD': JSON.stringify(!portable) },
   build: {
     write: false,
     assetsInlineLimit: () => true,
@@ -77,7 +82,11 @@ const { output } = await build({
             urls.set(el.dataset.screen, URL.createObjectURL(new Blob([bytes], {type: 'image/webp'})))
             el.remove()
           }
-          for (const group of galleries.values()) for (const shot of group) if(urls.has(shot.src)) shot.src = urls.get(shot.src)
+          for (const group of galleries.values()) for (const shot of group) {
+            if (!urls.has(shot.src)) continue
+            shot.src = urls.get(shot.src)
+            if (shot.field) shot.image = shot.src
+          }
         `
           )
         }

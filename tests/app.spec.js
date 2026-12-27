@@ -14,6 +14,7 @@ async function checkDownload(page, format, selection) {
   await click(page, 'Download datapack')
   const download = await waiting
   const zip = unzipSync(readFileSync(await download.path()))
+  expect(Object.keys(zip).some((p) => /\.(webp|png|jpg)$/i.test(p))).toBe(false)
   const json = (path) => JSON.parse(strFromU8(zip[path]))
   expect(json('pack.mcmeta').pack.min_format).toBe(format)
   const dimension = json('data/minecraft/dimension/overworld.json')
@@ -163,9 +164,49 @@ test('mobile selection, preview, details, and ZIP download', async ({ page }) =>
   await page.getByRole('button', { name: /World preview 1/ }).click()
   await click(page, 'Details for Bryce Canyon')
   await expect(page.getByText('terralith:bryce_canyon')).toBeVisible()
+  await expect(page.locator('.gallery img')).toHaveAttribute('src', './field/terralith__bryce_canyon.webp')
+  await page.locator('.gallery img').evaluate((img) => img.decode())
   await page.keyboard.press('Escape')
   await click(page, 'Close')
   await checkDownload(page, 129, ['terralith:bryce_canyon'])
+})
+
+test('survey photos lead all three galleries and use the original capture version', async ({ page }) => {
+  for (const [project, name, file] of [
+    ['Terralith', 'Alpine Highlands', 'terralith__alpine_highlands'],
+    ['Incendium', 'Ash Barrens', 'incendium__ash_barrens'],
+    ['Nullscape', 'Crystal Peaks', 'nullscape__crystal_peaks'],
+  ]) {
+    await click(page, project)
+    await click(page, 'Preview ' + name)
+    const photo = page.locator('.gallery img')
+    await expect(photo).toHaveAttribute('src', './field/' + file + '.webp')
+    await photo.evaluate((img) => img.decode())
+    await expect(page.locator('.source-line')).toContainText('Minecraft Java 26.4.1 · Seed 321')
+    await click(page, 'Next screenshot')
+    await expect(page.locator('.source-line a').first()).toHaveAttribute('href', /^https:/)
+    await expect(page.locator('.source-line')).not.toContainText('Seed 321')
+    await click(page, 'Previous screenshot')
+    await expect(photo).toHaveAttribute('src', './field/' + file + '.webp')
+    await click(page, 'Close')
+  }
+  await click(page, 'Terralith')
+  await click(page, 'Minecraft 26.4')
+  await page.getByRole('button', { name: /Java 26.3/ }).click()
+  await click(page, 'Preview Lavender Valley')
+  await expect(page.locator('.source-line')).toContainText('Minecraft Java 26.3 · Seed 321')
+  await page.locator('.gallery img').evaluate((img) => img.decode())
+})
+
+test('a failed survey photo falls back to the alternative image and its own credit', async ({ page }) => {
+  await page.route('**/field/terralith__alpine_highlands.webp', (route) => route.abort())
+  await page.route('https://static.wikitide.net/**', (route) =>
+    route.fulfill({ path: 'docs/field/terralith__alpine_highlands.webp' }),
+  )
+  await page.reload()
+  await click(page, 'Preview Alpine Highlands')
+  await expect(page.locator('.source-line a').first()).toHaveAttribute('href', /^https:\/\/stardustlabs\.miraheze\.org\//)
+  await page.locator('.gallery img').evaluate((img) => img.decode())
 })
 
 test('manual import after failed source download', async ({ page }) => {
@@ -195,15 +236,8 @@ test('standalone HTML opens offline and exports both releases', async ({ page, c
   await context.setOffline(true)
   await page.goto(pathToFileURL(path).href)
   await expect(page.locator('.cards article')).toHaveCount(130)
-  if (existsSync('public/screens'))
-    await expect
-      .poll(() =>
-        page
-          .locator('.choose img')
-          .first()
-          .evaluate((img) => img.naturalWidth),
-      )
-      .toBeGreaterThan(100)
+  await expect(page.locator('.choose img').first()).toHaveAttribute('src', /^blob:/)
+  await page.locator('.choose img').first().evaluate((img) => img.decode())
   await click(page, 'Biome map')
   await expect(page.locator('.map-view canvas')).toHaveCSS('opacity', '1')
   await click(page, 'Clear all')
@@ -216,7 +250,24 @@ test('standalone HTML opens offline and exports both releases', async ({ page, c
   await checkDownload(page, 121, ['terralith:tropical_jungle'])
 })
 
-test('offline wiki gallery, credits and a personal screenshot survive a reload', async ({ page, context }) => {
+test('personal screenshot overrides and restores a field photo across reloads', async ({ page }) => {
+  await page.getByLabel('Search biomes').fill('tundra')
+  await click(page, 'Preview Tundra')
+  const photo = page.locator('.gallery img')
+  const src = './field/terralith__tundra.webp'
+  await expect(photo).toHaveAttribute('src', src)
+  await page.getByLabel('Choose screenshot').setInputFiles('docs/field/terralith__alpine_highlands.webp')
+  await expect(page.locator('.source-line')).toContainText('Your screenshot')
+  await page.reload()
+  await page.getByLabel('Search biomes').fill('tundra')
+  await click(page, 'Preview Tundra')
+  await expect(page.locator('.source-line')).toContainText('Your screenshot')
+  await click(page, 'Remove mine')
+  await expect(photo).toHaveAttribute('src', src)
+  await photo.evaluate((img) => img.decode())
+})
+
+test('private build can show both field and optional cached wiki shots offline', async ({ page, context }) => {
   const path = 'Terralith Customizer.html'
   test.skip(!existsSync(path), 'Run npm run standalone first')
   await context.setOffline(true)
@@ -226,32 +277,16 @@ test('offline wiki gallery, credits and a personal screenshot survive a reload',
   const photo = page.locator('.gallery img')
   await expect.poll(() => photo.evaluate((img) => img.naturalWidth)).toBeGreaterThanOrEqual(640)
   const first = await photo.getAttribute('src')
+  await expect(page.locator('.source-line')).toContainText('Minecraft Java 26.4.1')
+  await click(page, 'Next screenshot')
   await expect(page.locator('.source-line a').first()).toHaveAttribute(
     'href',
     /^https:\/\/stardustlabs\.miraheze\.org\//,
   )
-  await click(page, 'Next screenshot')
   await expect(photo).not.toHaveAttribute('src', first)
+  await photo.evaluate((img) => img.decode())
   await click(page, 'Previous screenshot')
   await expect(photo).toHaveAttribute('src', first)
-  await click(page, 'Close')
-  await page.getByLabel('Search biomes').fill('tundra')
-  await click(page, 'Preview Tundra')
-  await expect(page.locator('.gallery .missing-shot')).toBeVisible()
-  await page
-    .getByLabel('Choose screenshot')
-    .setInputFiles({
-      name: 'test.png',
-      mimeType: 'image/png',
-      buffer: Buffer.from(await page.locator('.gallery').screenshot()),
-    })
-  await expect(page.locator('.source-line')).toContainText('Your screenshot')
-  await page.reload()
-  await page.getByLabel('Search biomes').fill('tundra')
-  await click(page, 'Preview Tundra')
-  await expect(page.locator('.source-line')).toContainText('Your screenshot')
-  await click(page, 'Remove mine')
-  await expect(page.locator('.gallery .missing-shot')).toBeVisible()
 })
 
 test('switch dimensions, keep independent choices, combine and retarget an export offline', async ({
@@ -335,7 +370,13 @@ test('public HTML contains no embedded originals and exports a selection with li
     )
   }
   expect(readFileSync(file, 'utf8')).not.toMatch(/<script[^>]+type="application\/octet-stream"/)
+  const imageUrl = 'https://geph.github.io/stardust-labs-biome-customizer/field/terralith__alpine_highlands.webp'
+  await page.route(imageUrl, (route) => route.fulfill({ path: 'docs/field/terralith__alpine_highlands.webp' }))
   await page.goto(pathToFileURL(file).href)
+  await click(page, 'Preview Alpine Highlands')
+  await expect(page.locator('.gallery img')).toHaveAttribute('src', imageUrl)
+  await page.locator('.gallery img').evaluate((img) => img.decode())
+  await click(page, 'Close')
   await click(page, 'Incendium')
   await click(page, 'Clear all')
   await click(page, 'Magma Marsh')

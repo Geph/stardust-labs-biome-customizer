@@ -8,6 +8,7 @@ Pick exactly which biomes Minecraft Java Edition can generate in the Overworld, 
 
 | Terralith · Overworld | Incendium · Nether | Nullscape · End |
 | :---: | :---: | :---: |
+| ![Bryce Canyon in Minecraft](docs/field/terralith__bryce_canyon.webp) | ![Inverted Forest in Minecraft](docs/field/incendium__inverted_forest.webp) | ![Crystal Peaks in Minecraft](docs/field/nullscape__crystal_peaks.webp) |
 | ![An alpine meadow between a snowy peak and cherry trees](docs/Terralith.png) | ![A lava river through dark peaks and red dunes](docs/Incendium.png) | ![Floating islands with amethyst spires](docs/Nullscape.png) |
 
 ## Make a datapack
@@ -39,17 +40,23 @@ The companion ZIP filters the original climate ranges in their original order. M
 
 The miniature combines up to ten selected biomes. The [map](map/README.md) uses simulated climate fields with the release’s actual biome ranges. Both views illustrate the selection. They cannot predict a specific seed.
 
-The gallery links to in-game screenshots from the [Stardust Labs Wiki](https://stardustlabs.miraheze.org/wiki/Terralith), [Minecraft Wiki](https://minecraft.wiki/w/Biome) and [Incendium gallery](https://modrinth.com/datapack/incendium/gallery). Screenshots span different releases and shaders. Four Terralith entries lack a verified screenshot so far, namely Tundra, Old Growth Snowy Taiga, Caves and Coral Caves. The [Overworld](catalog/screenshots.json) and [Nether and End](catalog/dimension-screens.json) catalogs record the sources and credits.
+The top row above and the first photo on every card come from the [Minecraft Field Survey](docs/field/). It covers **172 distinct biome IDs** across the two versions, including vanilla biomes. The survey used seed `321` in unfiltered worlds with the original packs. Minecraft Java 26.4.1 supplied 150 views and Java 26.3 supplied the 22 older Terralith views. Shared biomes use the newer image. Expand a card to check the capture version or open the full photo.
+
+With clouds disabled, the camera waited at least 6.8 seconds, checked every chunk within a 12-chunk radius and waited for the render queue to clear. Some darker views use Night Vision. The camera and the focal point both matched the displayed biome in Minecraft. Nearby terrain can include other biomes. For the Nether photos the client used default textures without the optional Incendium resource pack.
+
+To revisit a view, use the [camera positions and teleport commands](docs/camera-positions.tsv) in Spectator mode with commands enabled. For Java 26.4.1 enable all three matching original datapacks. For 26.3 use Terralith 2.6.5 alone. Leave companion overrides disabled. Customizing the generation table can change which biomes appear at those coordinates.
+
+The gallery arrows show more photographs from the [Stardust Labs Wiki](https://stardustlabs.miraheze.org/wiki/Terralith), [Minecraft Wiki](https://minecraft.wiki/w/Biome) and [Incendium gallery](https://modrinth.com/datapack/incendium/gallery). These span different releases and shaders. The [Overworld](catalog/screenshots.json) and [Nether and End](catalog/dimension-screens.json) catalogs record their sources and credits. A screenshot you add takes priority until you remove it.
 
 ## Build and verify
 
 Use Node.js 22.12 or newer. Run `npm ci` and then `npm run dev`. The app processes archives in the browser. Selections, imported archives and personal screenshots are never uploaded.
 
-- `npm run build` writes a static site to `dist/`.
-- `npm run portable` rebuilds both `Biome Customizer.html` and `docs/index.html` with links to the original resources. Commit both files after source changes. GitHub Pages publishes the `/docs` folder on `main`.
+- `npm run build` writes a static site to `dist/` and copies the survey photographs from `docs/field/`. Each WebP uses its biome ID with `:` and `/` replaced by `__`.
+- `npm run portable` rebuilds both `Biome Customizer.html` and `docs/index.html` with links to the original resources. The site loads field photos relative to its own URL. The downloaded HTML loads them from GitHub Pages. Commit both files after source changes. GitHub Pages publishes the `/docs` folder on `main`.
 - `npm test` runs the generator, catalog, map and preview tests. For browser checks, run `npx playwright install chromium` and then `npm run test:ui`. The default tests use synthetic data when the originals are unavailable.
 - For optional archive checks, place the matching original releases under `.local/` as `3.0.0.zip`, `2.6.5.zip`, `incendium-26.3.zip`, `incendium-26.4.zip`, `nullscape-26.3.zip` and `nullscape-26.4.zip`. The same Incendium ZIP works for both. The Nullscape ZIPs differ.
-- `npm run standalone` embeds those local generation tables for personal use. It also embeds local WebP previews if the complete gallery exists under `public/screens/`. This personal build is excluded from Git.
+- `npm run standalone` embeds those local generation tables and all survey photographs for personal use. It also embeds additional local WebP previews if the complete gallery exists under `public/screens/`. This personal build is excluded from Git.
 - [Minecraft registry verification](engine/validation.md) describes the offline Java checks, including a three-dimension export on both releases.
 
 ## Licensing

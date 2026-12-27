@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react'
 import { ImageOff, X } from 'lucide-react'
-import { useGallery, photoURL } from './screens'
+import { useGallery, photoURL, skipMissingPhoto } from './screens'
 
 export function Picture({ biome, className = '', index = 0, large = false }) {
   const image = useGallery(biome.id)[index]
@@ -16,7 +16,9 @@ export function Picture({ biome, className = '', index = 0, large = false }) {
           loading="lazy"
           referrerPolicy="no-referrer"
           src={display}
-          onError={() => setFailed(display)}
+          onError={() => {
+            if (!skipMissingPhoto(biome.id, image)) setFailed(display)
+          }}
         />
       ) : (
         <span className="missing-shot">
